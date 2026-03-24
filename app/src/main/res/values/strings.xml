@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">RutinasFit</string>
+    <!-- Reemplaza el valor por tu OAuth 2.0 Web client ID (ver Firebase console) -->
+    <string name="default_web_client_id">YOUR_DEFAULT_WEB_CLIENT_ID</string>
+</resources>

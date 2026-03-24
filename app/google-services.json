@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "987417097167",
+    "project_id": "rutinasfit-b5983",
+    "storage_bucket": "rutinasfit-b5983.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987417097167:android:b8c0ddb172effebbbfd8ba",
+        "android_client_info": {
+          "package_name": "com.powerteam.rutinasfit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "987417097167-vv8iun62efsbhlc2o1543j449esg0sao.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.powerteam.rutinasfit",
+            "certificate_hash": "64b1a270a214e71e1695137848a666cd91aec9fd"
+          }
+        },
+        {
+          "client_id": "987417097167-i40uvc64vm4hkmmucr2gpg1v8cg251pm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoie9RxCi7uOz9ton3l-IL1PRK-TBJIiE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "987417097167-i40uvc64vm4hkmmucr2gpg1v8cg251pm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
